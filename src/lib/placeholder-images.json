@@ -9,7 +9,7 @@
     {
       "id": "about",
       "description": "A modern dashboard displaying complex business analytics, representing SAP's data processing capabilities.",
-      "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkYXNoYm9hcmR8ZW58MHx8fHwxNzIyMjc4MjI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaH3fHxkYXNoYm9hcmR8ZW58MHx8fHwxNzIyMjc4MjI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "data dashboard"
     },
     {
@@ -26,9 +26,9 @@
     },
     {
       "id": "logo",
-      "description": "A square logo image with a warm sunset landscape, as requested by the user.",
-      "imageUrl": "https://picsum.photos/seed/sap-sunset-logo/200/200",
-      "imageHint": "sunset landscape"
+      "description": "A professional blue geometric hexagon logo with 'SAP Tech Hub' and 'SAP Training Center' text.",
+      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&q=80&w=400&h=400",
+      "imageHint": "blue geometric logo"
     }
   ]
 }

@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import { cn } from "@/lib/utils";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
@@ -12,13 +13,13 @@ export function Logo({ className, isFooter = false }: LogoProps) {
 
   return (
     <div className={cn("flex items-center gap-3", className)}>
-      <div className="relative h-10 w-10 flex-shrink-0 overflow-hidden rounded-md border border-border/50 sm:h-12 sm:w-12 shadow-sm">
+      <div className="relative h-10 w-10 flex-shrink-0 overflow-hidden rounded-md border border-border/50 sm:h-12 sm:w-12 shadow-sm bg-white">
         {logoImg && (
           <Image
             src={logoImg.imageUrl}
             alt="SAP Tech Hub Logo"
             fill
-            className="object-cover"
+            className="object-contain p-1"
             data-ai-hint={logoImg.imageHint}
           />
         )}
@@ -31,7 +32,7 @@ export function Logo({ className, isFooter = false }: LogoProps) {
         )}>
             SAP TECH HUB
         </span>
-        <div className="mt-1">
+        <div className="mt-1 hidden sm:block">
             <span className={cn(
               "text-[10px] font-semibold tracking-[0.1em] uppercase leading-none sm:tracking-[0.2em]",
               isFooter ? "text-primary-foreground/80" : "text-muted-foreground"
