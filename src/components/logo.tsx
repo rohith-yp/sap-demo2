@@ -1,4 +1,3 @@
-
 import { cn } from "@/lib/utils";
 
 type LogoProps = {
@@ -12,32 +11,41 @@ export function Logo({ className, isFooter = false }: LogoProps) {
       <div className="flex-shrink-0">
         <svg
           width="45"
-          height="45"
+          height="52"
           viewBox="0 0 100 115"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
           className="h-10 w-auto"
         >
-          {/* Hexagon Base - Solid Blue as per brand image */}
+          {/* Top Face */}
           <path
-            d="M50 0L93.3013 25V75L50 100L6.69873 75V25L50 0Z"
+            d="M50 5L90 28.5L50 52L10 28.5L50 5Z"
+            fill="#5BB7E5"
+          />
+          <path
+            d="M50 15L75 29.5L50 44L25 29.5L50 15Z"
+            fill="#1E40AF"
+          />
+          {/* Right Face */}
+          <path
+            d="M50 52L90 28.5V75.5L50 99V52Z"
+            fill="#2563EB"
+          />
+          {/* Left Face */}
+          <path
+            d="M10 28.5L50 52V99L10 75.5V28.5Z"
             fill="#3B82F6"
           />
-          {/* Globe Element - White lines as per brand image */}
-          <circle cx="50" cy="50" r="22" stroke="white" strokeWidth="2.5" />
+          {/* Geometric Cutouts to simulate the "SAP" isometric style */}
           <path
-            d="M50 28V72M28 50H72"
-            stroke="white"
-            strokeWidth="2.5"
-            strokeLinecap="round"
+            d="M30 40V65L50 76V52L30 40Z"
+            fill="#1E3A8A"
+            opacity="0.3"
           />
-          <ellipse
-            cx="50"
-            cy="50"
-            rx="10"
-            ry="22"
-            stroke="white"
-            strokeWidth="2.5"
+          <path
+            d="M70 40V65L50 76V52L70 40Z"
+            fill="#1D4ED8"
+            opacity="0.3"
           />
         </svg>
       </div>
@@ -45,7 +53,7 @@ export function Logo({ className, isFooter = false }: LogoProps) {
         <span
           className={cn(
             "font-headline font-bold text-xl tracking-tight",
-            isFooter ? "text-primary-foreground" : "text-primary"
+            isFooter ? "text-primary-foreground" : "text-foreground"
           )}
         >
           SAP TECH HUB
