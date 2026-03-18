@@ -13,14 +13,15 @@ export function Logo({ className, isFooter = false }: LogoProps) {
 
   return (
     <div className={cn("flex items-center gap-3", className)}>
-      <div className="relative h-10 w-10 flex-shrink-0 overflow-hidden rounded-md border border-border/50 sm:h-12 sm:w-12 shadow-sm bg-white">
+      <div className="relative h-10 w-10 flex-shrink-0 overflow-hidden rounded-md sm:h-12 sm:w-12 bg-white flex items-center justify-center">
         {logoImg && (
           <Image
             src={logoImg.imageUrl}
             alt="SAP Tech Hub Logo"
             fill
-            className="object-contain p-1"
+            className="object-contain p-0.5"
             data-ai-hint={logoImg.imageHint}
+            priority
           />
         )}
       </div>
