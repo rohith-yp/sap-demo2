@@ -26,9 +26,9 @@
     },
     {
       "id": "logo",
-      "description": "A professional hexagonal cubic logo for a technology company.",
-      "imageUrl": "https://picsum.photos/seed/saplogo/200/200",
-      "imageHint": "tech logo"
+      "description": "A square logo image with a warm sunset landscape, as requested by the user.",
+      "imageUrl": "https://picsum.photos/seed/sap-sunset-logo/200/200",
+      "imageHint": "sunset landscape"
     }
   ]
 }
