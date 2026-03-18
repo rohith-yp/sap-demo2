@@ -14,8 +14,7 @@ function Calendar({
   className,
   classNames,
   showOutsideDays = true,
-  ...props
-}: CalendarProps) {
+  ...props}: CalendarProps) {
   return (
     <DayPicker
       showOutsideDays={showOutsideDays}
