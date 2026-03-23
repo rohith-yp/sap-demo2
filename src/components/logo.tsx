@@ -36,7 +36,7 @@ export function Logo({ className, isFooter = false }: LogoProps) {
             d="M10 28.5L50 52V99L10 75.5V28.5Z"
             fill="#3B82F6"
           />
-          {/* Geometric Cutouts to simulate the "SAP" isometric style */}
+          {/* Isometric shadows/details */}
           <path
             d="M30 40V65L50 76V52L30 40Z"
             fill="#1E3A8A"
