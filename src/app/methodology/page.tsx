@@ -7,7 +7,6 @@ import {
   ArrowRight
 } from "lucide-react";
 import { type Metadata } from "next";
-import { ScrollArea } from "@/components/ui/scroll-area";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
@@ -123,11 +122,11 @@ export default function ServicesPage() {
 
       <section className="w-full py-16 md:py-24 bg-background">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="grid gap-12 lg:grid-cols-1 max-w-6xl mx-auto">
+          <div className="grid gap-12 lg:grid-cols-1 max-w-5xl mx-auto">
             {services.map((service, index) => (
               <div
                 key={service.title}
-                className="group relative h-[800px] lg:h-[650px] [perspective:2000px]"
+                className="group relative h-[900px] md:h-[750px] lg:h-[650px] [perspective:2000px]"
               >
                 <div className="relative h-full w-full transition-all duration-700 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)]">
                   {/* Front Side */}
@@ -157,9 +156,9 @@ export default function ServicesPage() {
                   </div>
 
                   {/* Back Side */}
-                  <div className="absolute inset-0 h-full w-full rounded-2xl border-2 border-primary bg-primary p-8 text-primary-foreground shadow-2xl [backface-visibility:hidden] [transform:rotateY(180deg)] overflow-hidden">
+                  <div className="absolute inset-0 h-full w-full rounded-2xl border-2 border-primary bg-primary p-6 md:p-8 text-primary-foreground shadow-2xl [backface-visibility:hidden] [transform:rotateY(180deg)] overflow-hidden">
                     <div className="flex h-full flex-col">
-                      <div className="flex items-center justify-between mb-8 border-b border-primary-foreground/20 pb-4">
+                      <div className="flex items-center justify-between mb-6 border-b border-primary-foreground/20 pb-4">
                         <h4 className="font-headline text-2xl font-bold">
                           {service.curriculumTitle}
                         </h4>
@@ -168,14 +167,14 @@ export default function ServicesPage() {
                         </span>
                       </div>
                       
-                      <div className="flex-1 overflow-hidden">
-                        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-3">
+                      <div className="flex-1 overflow-y-auto pr-2 custom-scrollbar">
+                        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-2">
                           {service.modules.map((module, idx) => (
-                            <div key={idx} className="flex items-start gap-3 group/item">
+                            <div key={idx} className="flex items-start gap-2 group/item">
                               <div className="mt-1 flex-shrink-0">
-                                <CheckCircle2 className="h-4 w-4 text-primary-foreground/70" />
+                                <CheckCircle2 className="h-3.5 w-3.5 text-primary-foreground/80" />
                               </div>
-                              <span className="text-sm font-medium leading-tight">
+                              <span className="text-[13px] font-medium leading-tight">
                                 {idx + 1}. {module}
                               </span>
                             </div>
@@ -183,8 +182,8 @@ export default function ServicesPage() {
                         </div>
                       </div>
 
-                      <div className="mt-8 pt-6 border-t border-primary-foreground/20 text-center">
-                        <p className="text-sm font-bold uppercase tracking-[0.3em] opacity-80">
+                      <div className="mt-6 pt-4 border-t border-primary-foreground/20 text-center">
+                        <p className="text-[10px] font-bold uppercase tracking-[0.3em] opacity-80">
                           100% Online Certification Prep
                         </p>
                       </div>
