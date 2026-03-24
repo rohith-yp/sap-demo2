@@ -134,8 +134,8 @@ export default function Home() {
               Master the world&apos;s leading enterprise software with SAP Tech Hub. Our expert-led courses pave your way to a successful career in the SAP ecosystem.
             </p>
             <div className="flex flex-col gap-4 min-[400px]:flex-row">
-              <Button asChild size="lg">
-                <Link href="/about">Discover Our Mission</Link>
+              <Button size="lg" className="text-lg px-8">
+                Book an Appointment
               </Button>
             </div>
           </div>
