@@ -1,10 +1,78 @@
 import Image from "next/image";
 import Link from "next/link";
-import { GraduationCap, Users, Briefcase, Building2 } from "lucide-react";
+import { GraduationCap, Users, Briefcase } from "lucide-react";
 
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+
+// Simple SVG Logo Components for Companies
+const AccentureLogo = () => (
+  <svg viewBox="0 0 24 24" className="h-8 w-8 fill-primary" xmlns="http://www.w3.org/2000/svg">
+    <path d="M12 2l10 10-10 10-2-2 8-8-8-8z"/>
+  </svg>
+);
+
+const DeloitteLogo = () => (
+  <svg viewBox="0 0 24 24" className="h-8 w-8 fill-primary" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="12" cy="12" r="10"/>
+    <circle cx="12" cy="12" r="4" className="fill-white"/>
+  </svg>
+);
+
+const IBMLogo = () => (
+  <svg viewBox="0 0 24 24" className="h-8 w-8 fill-primary" xmlns="http://www.w3.org/2000/svg">
+    <path d="M2 4h20v2H2zm0 4h20v2H2zm0 4h20v2H2zm0 4h20v2H2z"/>
+  </svg>
+);
+
+const CapgeminiLogo = () => (
+  <svg viewBox="0 0 24 24" className="h-8 w-8 fill-primary" xmlns="http://www.w3.org/2000/svg">
+    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
+    <path d="M12 6c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6z"/>
+  </svg>
+);
+
+const TCSLogo = () => (
+  <svg viewBox="0 0 24 24" className="h-8 w-8 fill-primary" xmlns="http://www.w3.org/2000/svg">
+    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+  </svg>
+);
+
+const InfosysLogo = () => (
+  <svg viewBox="0 0 24 24" className="h-8 w-8 fill-primary" xmlns="http://www.w3.org/2000/svg">
+    <rect x="2" y="4" width="20" height="16" rx="2"/>
+    <path d="M7 8l3 4-3 4M17 16h-4" stroke="white" strokeWidth="2" strokeLinecap="round"/>
+  </svg>
+);
+
+const WiproLogo = () => (
+  <svg viewBox="0 0 24 24" className="h-8 w-8 fill-primary" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" strokeWidth="2"/>
+    <circle cx="12" cy="12" r="4"/>
+  </svg>
+);
+
+const CognizantLogo = () => (
+  <svg viewBox="0 0 24 24" className="h-8 w-8 fill-primary" xmlns="http://www.w3.org/2000/svg">
+    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+  </svg>
+);
+
+const PwCLogo = () => (
+  <svg viewBox="0 0 24 24" className="h-8 w-8 fill-primary" xmlns="http://www.w3.org/2000/svg">
+    <rect x="4" y="4" width="7" height="7"/>
+    <rect x="13" y="4" width="7" height="7"/>
+    <rect x="4" y="13" width="7" height="7"/>
+    <rect x="13" y="13" width="7" height="7" className="fill-primary/40"/>
+  </svg>
+);
+
+const KPMGLogo = () => (
+  <svg viewBox="0 0 24 24" className="h-8 w-8 fill-primary" xmlns="http://www.w3.org/2000/svg">
+    <path d="M3 3h4v18H3zm14 0h4v18h-4zM10 3h4v18h-4z" opacity="0.6"/>
+  </svg>
+);
 
 const whoCanJoin = [
   {
@@ -25,16 +93,16 @@ const whoCanJoin = [
 ];
 
 const companies = [
-  { name: "Accenture", icon: <Building2 className="h-8 w-8 text-primary/60" /> },
-  { name: "Deloitte", icon: <Building2 className="h-8 w-8 text-primary/60" /> },
-  { name: "IBM", icon: <Building2 className="h-8 w-8 text-primary/60" /> },
-  { name: "Capgemini", icon: <Building2 className="h-8 w-8 text-primary/60" /> },
-  { name: "TCS", icon: <Building2 className="h-8 w-8 text-primary/60" /> },
-  { name: "Infosys", icon: <Building2 className="h-8 w-8 text-primary/60" /> },
-  { name: "Wipro", icon: <Building2 className="h-8 w-8 text-primary/60" /> },
-  { name: "Cognizant", icon: <Building2 className="h-8 w-8 text-primary/60" /> },
-  { name: "PwC", icon: <Building2 className="h-8 w-8 text-primary/60" /> },
-  { name: "KPMG", icon: <Building2 className="h-8 w-8 text-primary/60" /> },
+  { name: "Accenture", icon: <AccentureLogo /> },
+  { name: "Deloitte", icon: <DeloitteLogo /> },
+  { name: "IBM", icon: <IBMLogo /> },
+  { name: "Capgemini", icon: <CapgeminiLogo /> },
+  { name: "TCS", icon: <TCSLogo /> },
+  { name: "Infosys", icon: <InfosysLogo /> },
+  { name: "Wipro", icon: <WiproLogo /> },
+  { name: "Cognizant", icon: <CognizantLogo /> },
+  { name: "PwC", icon: <PwCLogo /> },
+  { name: "KPMG", icon: <KPMGLogo /> },
 ];
 
 export default function Home() {
@@ -110,12 +178,11 @@ export default function Home() {
           </div>
         </div>
         <div className="relative flex w-full">
-          {/* Scrolling Marquee Container */}
           <div className="flex animate-scroll whitespace-nowrap py-4">
             {/* First set of companies */}
             {companies.map((company, index) => (
-              <div key={`company-1-${index}`} className="flex items-center gap-3 px-12">
-                <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-white shadow-sm">
+              <div key={`company-1-${index}`} className="flex items-center gap-4 px-12">
+                <div className="flex h-16 w-16 items-center justify-center rounded-xl bg-white shadow-sm transition-transform hover:scale-110">
                   {company.icon}
                 </div>
                 <span className="text-xl font-bold font-headline text-muted-foreground/80">{company.name}</span>
@@ -123,8 +190,8 @@ export default function Home() {
             ))}
             {/* Duplicate set for infinite loop */}
             {companies.map((company, index) => (
-              <div key={`company-2-${index}`} className="flex items-center gap-3 px-12">
-                <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-white shadow-sm">
+              <div key={`company-2-${index}`} className="flex items-center gap-4 px-12">
+                <div className="flex h-16 w-16 items-center justify-center rounded-xl bg-white shadow-sm transition-transform hover:scale-110">
                   {company.icon}
                 </div>
                 <span className="text-xl font-bold font-headline text-muted-foreground/80">{company.name}</span>
