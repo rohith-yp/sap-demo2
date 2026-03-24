@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Logo } from './logo';
-import { Linkedin, Instagram } from 'lucide-react';
+import { Linkedin, Instagram, Youtube } from 'lucide-react';
 
 const WhatsAppIcon = ({ className }: { className?: string }) => (
   <svg
@@ -26,8 +26,13 @@ const socialLinks = [
   },
   { 
     name: 'WhatsApp', 
-    href: '#', // Add your WhatsApp channel link here
+    href: '#',
     icon: <WhatsAppIcon className="h-6 w-6" /> 
+  },
+  { 
+    name: 'YouTube', 
+    href: '#',
+    icon: <Youtube className="h-6 w-6" /> 
   },
 ];
 
