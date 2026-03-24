@@ -17,6 +17,7 @@ export function Logo({ className, isFooter = false }: LogoProps) {
           xmlns="http://www.w3.org/2000/svg"
           className="h-10 w-auto"
         >
+          {/* Official Isometric Logo Branding */}
           {/* Top Face */}
           <path
             d="M50 5L90 28.5L50 52L10 28.5L50 5Z"
