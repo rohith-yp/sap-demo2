@@ -1,11 +1,6 @@
 import {
   ShoppingCart,
   Landmark,
-  Boxes,
-  Factory,
-  Code,
-  Server,
-  Users,
   ClipboardCheck,
 } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -18,43 +13,18 @@ export const metadata: Metadata = {
 const services = [
   {
     icon: <ShoppingCart className="h-10 w-10 text-primary" />,
-    title: "SAP S/4HANA Sales (SD)",
-    description: "Master the complete sales and distribution cycle, from order to cash.",
+    title: "SAP SD",
+    description: "Master the complete sales and distribution cycle, from order to cash processes.",
   },
   {
     icon: <Landmark className="h-10 w-10 text-primary" />,
-    title: "SAP S/4HANA Finance (FICO)",
-    description: "Gain expertise in financial accounting and management reporting.",
-  },
-  {
-    icon: <Boxes className="h-10 w-10 text-primary" />,
-    title: "SAP Materials Management (MM)",
-    description: "Learn the core processes of procurement and inventory management.",
-  },
-  {
-    icon: <Factory className="h-10 w-10 text-primary" />,
-    title: "SAP Production Planning (PP)",
-    description: "Understand the planning and execution of manufacturing processes.",
-  },
-  {
-    icon: <Code className="h-10 w-10 text-primary" />,
-    title: "SAP ABAP Development",
-    description: "Become a proficient SAP developer on both ECC and S/4HANA.",
-  },
-  {
-    icon: <Server className="h-10 w-10 text-primary" />,
-    title: "SAP Basis Administration",
-    description: "Manage, maintain, and secure complex SAP system landscapes.",
-  },
-  {
-    icon: <Users className="h-10 w-10 text-primary" />,
-    title: "SAP SuccessFactors (HCM)",
-    description: "Specialize in cloud-based human experience management and payroll.",
+    title: "SAP FICO",
+    description: "Gain comprehensive expertise in financial accounting and management reporting.",
   },
   {
     icon: <ClipboardCheck className="h-10 w-10 text-primary" />,
-    title: "SAP Testing",
-    description: "Ensure the quality and reliability of SAP applications and processes.",
+    title: "Testing (HPALM)",
+    description: "Learn professional software testing methodologies using HP Application Lifecycle Management.",
   },
 ];
 
@@ -67,14 +37,14 @@ export default function ServicesPage() {
             Our Services
           </h1>
           <p className="mt-4 max-w-3xl mx-auto text-muted-foreground md:text-lg">
-            Comprehensive training across key SAP modules to advance your career.
+            Specialized training in core SAP modules and testing to accelerate your career growth.
           </p>
         </div>
       </section>
 
       <section className="w-full py-16 md:py-24">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 max-w-5xl mx-auto">
             {services.map((service) => (
               <Card key={service.title} className="text-center transition-transform hover:scale-105 hover:shadow-lg">
                 <CardHeader className="items-center">
@@ -97,7 +67,7 @@ export default function ServicesPage() {
               See Our Classes in Action
             </h2>
             <p className="text-muted-foreground md:text-lg">
-              Get a glimpse of our teaching style and the quality of our training.
+              Get a glimpse of our teaching style and the quality of our training sessions.
             </p>
           </div>
           <div className="mt-12 max-w-4xl mx-auto">
