@@ -3,6 +3,7 @@ import {
   Landmark,
   ClipboardCheck,
   CheckCircle2,
+  MonitorPlay
 } from "lucide-react";
 import { type Metadata } from "next";
 
@@ -14,40 +15,40 @@ const services = [
   {
     icon: <ShoppingCart className="h-12 w-12 text-primary" />,
     title: "SAP SD",
-    description: "Master the complete Sales and Distribution cycle.",
+    description: "Master the complete Sales and Distribution cycle via live sessions.",
     modules: [
       "Master Data Management",
       "Sales Order Processing",
       "Pricing & Condition Technique",
       "Shipping & Transportation",
       "Billing & Invoicing",
-      "Credit Management",
+      "Online Practical Labs",
     ],
   },
   {
     icon: <Landmark className="h-12 w-12 text-primary" />,
     title: "SAP FICO",
-    description: "Comprehensive expertise in Financial Accounting & Controlling.",
+    description: "Expertise in Financial Accounting & Controlling (100% Online).",
     modules: [
       "General Ledger Accounting",
       "Accounts Payable & Receivable",
       "Asset Accounting",
       "Cost Center Accounting",
       "Profit Center Accounting",
-      "Financial Reporting (IFRS/GAAP)",
+      "Remote ERP Access & Training",
     ],
   },
   {
     icon: <ClipboardCheck className="h-12 w-12 text-primary" />,
     title: "Testing (HPALM)",
-    description: "Professional software testing with HP ALM methodology.",
+    description: "Software testing with HP ALM methodology (Online Workshops).",
     modules: [
       "Test Planning & Strategy",
       "Manual & Automated Testing",
       "Defect Management Life Cycle",
       "Requirement Traceability Matrix",
       "Regression Testing Protocols",
-      "HP ALM Tool Administration",
+      "HP ALM Virtual Admin Training",
     ],
   },
 ];
@@ -57,11 +58,15 @@ export default function ServicesPage() {
     <>
       <section className="w-full py-16 md:py-24 lg:py-32 bg-secondary">
         <div className="container mx-auto px-4 md:px-6 text-center">
+          <div className="inline-flex items-center gap-2 bg-primary/10 px-4 py-2 rounded-full border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest mb-4">
+            <MonitorPlay className="h-3 w-3" />
+            100% Virtual Classroom
+          </div>
           <h1 className="text-3xl font-bold font-headline tracking-tight text-primary sm:text-4xl md:text-5xl">
             Our Core Specializations
           </h1>
           <p className="mt-4 max-w-3xl mx-auto text-muted-foreground md:text-lg">
-            Hover or tap on the modules below to see the detailed curriculum and what you will learn.
+            All training sessions are conducted <strong>Online</strong>. Hover or tap on the modules below to see the curriculum details.
           </p>
         </div>
       </section>
@@ -89,7 +94,7 @@ export default function ServicesPage() {
                       </p>
                       <div className="pt-4">
                         <span className="text-xs font-semibold uppercase tracking-wider text-primary bg-primary/10 px-3 py-1 rounded-full">
-                          Hover to view modules
+                          Hover for Online Modules
                         </span>
                       </div>
                     </div>
@@ -113,7 +118,7 @@ export default function ServicesPage() {
                       </ul>
                       <div className="mt-6 text-center">
                         <p className="text-xs font-bold uppercase tracking-widest text-primary-foreground/70">
-                          Industry Ready Certification
+                          Digital Course Access
                         </p>
                       </div>
                     </div>
@@ -129,10 +134,10 @@ export default function ServicesPage() {
         <div className="container mx-auto px-4 md:px-6">
           <div className="mx-auto max-w-3xl text-center space-y-4">
             <h2 className="text-3xl font-bold font-headline tracking-tight text-primary sm:text-4xl">
-              See Our Classes in Action
+              See Our Online Classes in Action
             </h2>
             <p className="text-muted-foreground md:text-lg">
-              Get a glimpse of our teaching style and the quality of our training sessions.
+              Get a glimpse of our teaching style and the quality of our <strong>virtual</strong> training sessions.
             </p>
           </div>
           <div className="mt-12 max-w-4xl mx-auto">

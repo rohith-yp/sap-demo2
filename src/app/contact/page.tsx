@@ -1,4 +1,4 @@
-import { Mail, MapPin, Phone, MessageCircle } from "lucide-react";
+import { Mail, MapPin, Phone, MessageCircle, Monitor } from "lucide-react";
 import { Separator } from "@/components/ui/separator";
 import { type Metadata } from "next";
 
@@ -22,9 +22,13 @@ export default function ContactPage() {
     <>
         <section className="w-full py-16 md:py-24 lg:py-32 bg-secondary">
             <div className="container mx-auto px-4 md:px-6 text-center">
+                <div className="inline-flex items-center gap-2 bg-primary/10 px-4 py-2 rounded-full border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest mb-4">
+                  <Monitor className="h-3 w-3" />
+                  No Offline Support
+                </div>
                 <h1 className="text-3xl font-bold font-headline tracking-tight text-primary sm:text-4xl md:text-5xl">Get In Touch</h1>
                 <p className="mt-4 max-w-3xl mx-auto text-muted-foreground md:text-lg">
-                    We&apos;re here to help you on your SAP journey. Reach out to us with any questions.
+                    Questions about our <strong>Online batches</strong>? We&apos;re here to help you on your virtual SAP journey.
                 </p>
             </div>
         </section>
@@ -34,12 +38,15 @@ export default function ContactPage() {
             <div className="grid gap-12 md:grid-cols-2">
               <div className="space-y-8">
                 <div className="space-y-4">
-                  <h3 className="text-2xl font-bold font-headline text-primary">Contact Information</h3>
+                  <h3 className="text-2xl font-bold font-headline text-primary">Virtual Office & Contact</h3>
+                  <p className="text-muted-foreground italic">
+                    Note: Our physical presence is for administrative purposes only. All classes and student support are 100% online.
+                  </p>
                   <div className="space-y-6">
                     <div className="flex items-start gap-4">
                       <MapPin className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
                       <div>
-                        <h4 className="font-semibold text-lg">Address</h4>
+                        <h4 className="font-semibold text-lg">Administrative HQ</h4>
                         <p className="text-muted-foreground">890 Broadway, New York, NY 10003, USA</p>
                       </div>
                     </div>
@@ -47,7 +54,7 @@ export default function ContactPage() {
                     <div className="flex items-start gap-4">
                       <Phone className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
                       <div>
-                        <h4 className="font-semibold text-lg">Phone</h4>
+                        <h4 className="font-semibold text-lg">Phone / WhatsApp</h4>
                         <a href="tel:+917019893365" className="text-muted-foreground hover:underline">
                             +91 7019893365
                         </a>
@@ -57,7 +64,7 @@ export default function ContactPage() {
                     <div className="flex items-start gap-4">
                       <Mail className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
                       <div>
-                        <h4 className="font-semibold text-lg">Email</h4>
+                        <h4 className="font-semibold text-lg">Email Support</h4>
                         <a href="mailto:saptechhub25@gmail.com" className="text-muted-foreground hover:underline">
                             saptechhub25@gmail.com
                         </a>
@@ -72,9 +79,9 @@ export default function ContactPage() {
                           href="https://whatsapp.com/channel/example-link"
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-muted-foreground hover:underline"
+                          className="text-muted-foreground hover:underline font-bold"
                         >
-                          Join our WhatsApp Channel
+                          Join for Batch Updates & Free Resources
                         </a>
                       </div>
                     </div>

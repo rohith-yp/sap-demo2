@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { GraduationCap, Users, Briefcase } from "lucide-react";
+import { GraduationCap, Users, Briefcase, Video } from "lucide-react";
 
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Button } from "@/components/ui/button";
@@ -127,15 +127,19 @@ export default function Home() {
         </div>
         <div className="relative z-10 container mx-auto px-4 md:px-6">
           <div className="flex flex-col items-center space-y-6">
+            <div className="inline-flex items-center gap-2 bg-primary/20 backdrop-blur-md px-4 py-2 rounded-full border border-primary/30 text-primary-foreground text-sm font-bold uppercase tracking-widest">
+              <Video className="h-4 w-4" />
+              100% Online Batches Only
+            </div>
             <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
               Empowerment Through SAP Education
             </h1>
             <p className="max-w-3xl text-lg text-white/90 md:text-xl">
-              Master the world&apos;s leading enterprise software with SAP Tech Hub. Our expert-led courses pave your way to a successful career in the SAP ecosystem.
+              Master the world&apos;s leading enterprise software with SAP Tech Hub. Our expert-led <strong>Online courses</strong> pave your way to a successful career from the comfort of your home.
             </p>
             <div className="flex flex-col gap-4 min-[400px]:flex-row">
-              <Button size="lg" className="text-lg px-8">
-                Book an Appointment
+              <Button size="lg" className="text-lg px-8 shadow-xl hover:scale-105 transition-transform" asChild>
+                <Link href="/contact">Book an Appointment</Link>
               </Button>
             </div>
           </div>
@@ -148,14 +152,16 @@ export default function Home() {
           <div className="mx-auto max-w-3xl text-center space-y-4">
             <h2 className="text-3xl font-bold font-headline tracking-tight text-primary sm:text-4xl">Who Can Join Us</h2>
             <p className="text-muted-foreground md:text-lg">
-              Our courses are designed for a diverse range of learners looking to excel in the SAP ecosystem.
+              Our <strong>Online-only</strong> sessions are designed for a diverse range of learners looking to excel in the SAP ecosystem without geographical constraints.
             </p>
           </div>
           <div className="mt-12 grid gap-8 md:grid-cols-3">
             {whoCanJoin.map((value) => (
-              <Card key={value.title} className="text-center transition-transform hover:scale-105 hover:shadow-lg">
+              <Card key={value.title} className="text-center transition-transform hover:scale-105 hover:shadow-lg border-2 hover:border-primary/50">
                 <CardHeader className="items-center">
-                  {value.icon}
+                  <div className="rounded-full bg-primary/10 p-4 mb-2">
+                    {value.icon}
+                  </div>
                   <CardTitle className="font-headline text-2xl">{value.title}</CardTitle>
                 </CardHeader>
                 <CardContent>
@@ -169,28 +175,17 @@ export default function Home() {
 
       {/* Companies Tied With Us Section */}
       <section id="companies" className="w-full py-16 md:py-24 bg-secondary overflow-hidden">
-        <div className="container mx-auto px-4 md:px-6 mb-12">
-          <div className="mx-auto max-w-3xl text-center space-y-4">
-            <h2 className="text-3xl font-bold font-headline tracking-tight text-primary sm:text-4xl">Companies Tied With Us</h2>
-            <p className="text-muted-foreground md:text-lg">
-              We take pride in our strong industry connections and the companies that trust our graduates.
-            </p>
-          </div>
+        <div className="container mx-auto px-4 md:px-6 mb-12 text-center">
+          <h2 className="text-3xl font-bold font-headline tracking-tight text-primary sm:text-4xl">Companies Tied With Us</h2>
+          <p className="mt-4 text-muted-foreground md:text-lg">
+            Our graduates have successfully secured positions in these globally recognized organizations.
+          </p>
         </div>
         <div className="relative flex w-full">
           <div className="flex animate-scroll whitespace-nowrap py-4">
-            {/* First set of companies */}
-            {companies.map((company, index) => (
-              <div key={`company-1-${index}`} className="flex items-center gap-4 px-12">
-                <div className="flex h-16 w-16 items-center justify-center rounded-xl bg-white shadow-sm transition-transform hover:scale-110">
-                  {company.icon}
-                </div>
-                <span className="text-xl font-bold font-headline text-muted-foreground/80">{company.name}</span>
-              </div>
-            ))}
-            {/* Duplicate set for infinite loop */}
-            {companies.map((company, index) => (
-              <div key={`company-2-${index}`} className="flex items-center gap-4 px-12">
+            {/* Double set for seamless loop */}
+            {[...companies, ...companies].map((company, index) => (
+              <div key={`${company.name}-${index}`} className="flex items-center gap-4 px-12">
                 <div className="flex h-16 w-16 items-center justify-center rounded-xl bg-white shadow-sm transition-transform hover:scale-110">
                   {company.icon}
                 </div>

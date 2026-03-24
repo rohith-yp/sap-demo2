@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Menu } from "lucide-react";
+import { Menu, Globe } from "lucide-react";
 import { useState } from "react";
 import { usePathname } from "next/navigation";
 
@@ -55,55 +55,63 @@ export default function Header() {
   const closeMenu = () => setMobileMenuOpen(false);
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b bg-background">
-      <div className="container mx-auto flex h-16 items-center justify-between px-4 md:px-6">
-        <Link href="/">
-          <Logo />
-        </Link>
-        <nav className="hidden items-center gap-8 md:flex">
-          {navLinks.map((link) => (
-            <NavLink
-              key={link.href}
-              {...link}
-              isActive={pathname === link.href}
-            />
-          ))}
-        </nav>
-        <div className="md:hidden">
-          <Sheet open={isMobileMenuOpen} onOpenChange={setMobileMenuOpen}>
-            <SheetTrigger asChild>
-              <Button variant="ghost" size="icon">
-                <Menu className="h-6 w-6" />
-                <span className="sr-only">Toggle navigation menu</span>
-              </Button>
-            </SheetTrigger>
-            <SheetContent side="right">
-              <SheetHeader className="sr-only">
-                <SheetTitle>Navigation Menu</SheetTitle>
-                <SheetDescription>
-                  Access site navigation links and information.
-                </SheetDescription>
-              </SheetHeader>
-              <div className="flex flex-col gap-6 p-6">
-                <Link href="/" onClick={closeMenu}>
-                  <Logo />
-                </Link>
-                <nav className="flex flex-col gap-4">
-                  {navLinks.map((link) => (
-                    <NavLink
-                      key={link.href}
-                      {...link}
-                      isActive={pathname === link.href}
-                      onClick={closeMenu}
-                      className="text-lg"
-                    />
-                  ))}
-                </nav>
-              </div>
-            </SheetContent>
-          </Sheet>
-        </div>
+    <div className="flex flex-col w-full sticky top-0 z-50">
+      {/* Online Only Banner */}
+      <div className="w-full bg-primary py-2 px-4 text-center text-primary-foreground text-xs font-bold tracking-wider flex items-center justify-center gap-2">
+        <Globe className="h-3 w-3 animate-pulse" />
+        <span>100% ONLINE CLASSES | NO OFFLINE BATCHES AVAILABLE</span>
       </div>
-    </header>
+      
+      <header className="w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+        <div className="container mx-auto flex h-16 items-center justify-between px-4 md:px-6">
+          <Link href="/">
+            <Logo />
+          </Link>
+          <nav className="hidden items-center gap-8 md:flex">
+            {navLinks.map((link) => (
+              <NavLink
+                key={link.href}
+                {...link}
+                isActive={pathname === link.href}
+              />
+            ))}
+          </nav>
+          <div className="md:hidden">
+            <Sheet open={isMobileMenuOpen} onOpenChange={setMobileMenuOpen}>
+              <SheetTrigger asChild>
+                <Button variant="ghost" size="icon">
+                  <Menu className="h-6 w-6" />
+                  <span className="sr-only">Toggle navigation menu</span>
+                </Button>
+              </SheetTrigger>
+              <SheetContent side="right">
+                <SheetHeader className="sr-only">
+                  <SheetTitle>Navigation Menu</SheetTitle>
+                  <SheetDescription>
+                    Access site navigation links and information.
+                  </SheetDescription>
+                </SheetHeader>
+                <div className="flex flex-col gap-6 p-6">
+                  <Link href="/" onClick={closeMenu}>
+                    <Logo />
+                  </Link>
+                  <nav className="flex flex-col gap-4">
+                    {navLinks.map((link) => (
+                      <NavLink
+                        key={link.href}
+                        {...link}
+                        isActive={pathname === link.href}
+                        onClick={closeMenu}
+                        className="text-lg"
+                      />
+                    ))}
+                  </nav>
+                </div>
+              </SheetContent>
+            </Sheet>
+          </div>
+        </div>
+      </header>
+    </div>
   );
 }
