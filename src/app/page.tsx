@@ -5,7 +5,6 @@ import { GraduationCap, Users, Briefcase } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import Reviews from "@/components/reviews";
 
 const whoCanJoin = [
   {
@@ -85,11 +84,6 @@ export default function Home() {
             ))}
           </div>
         </div>
-      </section>
-
-      {/* Testimonials Section */}
-      <section id="testimonials" className="w-full py-16 md:py-24 bg-secondary">
-        <Reviews />
       </section>
     </>
   );
