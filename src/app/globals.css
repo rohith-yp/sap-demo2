@@ -81,4 +81,16 @@
   .animate-bg-zoom {
     animation: bg-zoom 20s infinite alternate ease-in-out;
   }
+
+  @keyframes scroll {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  .animate-scroll {
+    animation: scroll 40s linear infinite;
+  }
 }

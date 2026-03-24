@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { GraduationCap, Users, Briefcase } from "lucide-react";
+import { GraduationCap, Users, Briefcase, Building2 } from "lucide-react";
 
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Button } from "@/components/ui/button";
@@ -22,6 +22,19 @@ const whoCanJoin = [
     title: "IT and Non-IT Graduates",
     description: "Transition into a high-demand tech career, regardless of your background.",
   },
+];
+
+const companies = [
+  { name: "Accenture", icon: <Building2 className="h-8 w-8 text-primary/60" /> },
+  { name: "Deloitte", icon: <Building2 className="h-8 w-8 text-primary/60" /> },
+  { name: "IBM", icon: <Building2 className="h-8 w-8 text-primary/60" /> },
+  { name: "Capgemini", icon: <Building2 className="h-8 w-8 text-primary/60" /> },
+  { name: "TCS", icon: <Building2 className="h-8 w-8 text-primary/60" /> },
+  { name: "Infosys", icon: <Building2 className="h-8 w-8 text-primary/60" /> },
+  { name: "Wipro", icon: <Building2 className="h-8 w-8 text-primary/60" /> },
+  { name: "Cognizant", icon: <Building2 className="h-8 w-8 text-primary/60" /> },
+  { name: "PwC", icon: <Building2 className="h-8 w-8 text-primary/60" /> },
+  { name: "KPMG", icon: <Building2 className="h-8 w-8 text-primary/60" /> },
 ];
 
 export default function Home() {
@@ -81,6 +94,41 @@ export default function Home() {
                   <p className="text-muted-foreground">{value.description}</p>
                 </CardContent>
               </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Companies Tied With Us Section */}
+      <section id="companies" className="w-full py-16 md:py-24 bg-secondary overflow-hidden">
+        <div className="container mx-auto px-4 md:px-6 mb-12">
+          <div className="mx-auto max-w-3xl text-center space-y-4">
+            <h2 className="text-3xl font-bold font-headline tracking-tight text-primary sm:text-4xl">Companies Tied With Us</h2>
+            <p className="text-muted-foreground md:text-lg">
+              We take pride in our strong industry connections and the companies that trust our graduates.
+            </p>
+          </div>
+        </div>
+        <div className="relative flex w-full">
+          {/* Scrolling Marquee Container */}
+          <div className="flex animate-scroll whitespace-nowrap py-4">
+            {/* First set of companies */}
+            {companies.map((company, index) => (
+              <div key={`company-1-${index}`} className="flex items-center gap-3 px-12">
+                <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-white shadow-sm">
+                  {company.icon}
+                </div>
+                <span className="text-xl font-bold font-headline text-muted-foreground/80">{company.name}</span>
+              </div>
+            ))}
+            {/* Duplicate set for infinite loop */}
+            {companies.map((company, index) => (
+              <div key={`company-2-${index}`} className="flex items-center gap-3 px-12">
+                <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-white shadow-sm">
+                  {company.icon}
+                </div>
+                <span className="text-xl font-bold font-headline text-muted-foreground/80">{company.name}</span>
+              </div>
             ))}
           </div>
         </div>
