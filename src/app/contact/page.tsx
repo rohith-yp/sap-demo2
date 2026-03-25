@@ -1,4 +1,5 @@
-import { Mail, MapPin, Phone, MessageCircle, Monitor } from "lucide-react";
+import { Mail, MapPin, Phone, MessageCircle, Monitor } from "lucide-material";
+import { Mail as MailIcon, MapPin as MapPinIcon, Phone as PhoneIcon, Monitor as MonitorIcon } from "lucide-react";
 import { Separator } from "@/components/ui/separator";
 import { type Metadata } from "next";
 
@@ -19,7 +20,6 @@ const WhatsAppIcon = ({ className }: { className?: string }) => (
 
 export default function ContactPage() {
   const officeAddress = "No 52, 14th main, SBM colony, srinivas nagar, BSK 1st stage, bangalore-560050";
-  // Updated to use a search-based pin without requiring a personal API key in the generic URL
   const pinnedMapEmbed = `https://maps.google.com/maps?q=${encodeURIComponent(officeAddress)}&t=&z=16&ie=UTF8&iwloc=&output=embed`;
 
   return (
@@ -27,7 +27,7 @@ export default function ContactPage() {
         <section className="w-full py-16 md:py-24 lg:py-32 bg-secondary">
             <div className="container mx-auto px-4 md:px-6 text-center">
                 <div className="inline-flex items-center gap-2 bg-primary/10 px-4 py-2 rounded-full border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest mb-4">
-                  <Monitor className="h-3 w-3" />
+                  <MonitorIcon className="h-3 w-3" />
                   No Offline Support
                 </div>
                 <h1 className="text-3xl font-bold font-headline tracking-tight text-primary sm:text-4xl md:text-5xl">Get In Touch</h1>
@@ -42,15 +42,15 @@ export default function ContactPage() {
             <div className="grid gap-12 md:grid-cols-2">
               <div className="space-y-8">
                 <div className="space-y-4">
-                  <h3 className="text-2xl font-bold font-headline text-primary">Administrative Office</h3>
+                  <h3 className="text-2xl font-bold font-headline text-primary">Office Information</h3>
                   <p className="text-muted-foreground italic">
                     Note: Our physical presence is for administrative purposes only. All classes and student support are 100% online.
                   </p>
                   <div className="space-y-6">
                     <div className="flex items-start gap-4">
-                      <MapPin className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
+                      <MapPinIcon className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
                       <div>
-                        <h4 className="font-semibold text-lg">HQ Address</h4>
+                        <h4 className="font-semibold text-lg">Administrative Office</h4>
                         <p className="text-muted-foreground">{officeAddress}</p>
                         <a 
                           href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(officeAddress)}`}
@@ -64,7 +64,7 @@ export default function ContactPage() {
                     </div>
                      <Separator />
                     <div className="flex items-start gap-4">
-                      <Phone className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
+                      <PhoneIcon className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
                       <div>
                         <h4 className="font-semibold text-lg">Phone / WhatsApp</h4>
                         <a href="tel:+917019893365" className="text-muted-foreground hover:underline">
@@ -74,7 +74,7 @@ export default function ContactPage() {
                     </div>
                      <Separator />
                     <div className="flex items-start gap-4">
-                      <Mail className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
+                      <MailIcon className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
                       <div>
                         <h4 className="font-semibold text-lg">Email Support</h4>
                         <a href="mailto:saptechhub25@gmail.com" className="text-muted-foreground hover:underline">
