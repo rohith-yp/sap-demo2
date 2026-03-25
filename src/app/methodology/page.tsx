@@ -195,11 +195,11 @@ export default function ServicesPage() {
 
       <section className="w-full py-16 md:py-24 bg-background">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="grid gap-12 max-w-4xl mx-auto">
+          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
             {services.map((service) => (
               <div
                 key={service.title}
-                className="group relative h-[550px] md:h-[500px] [perspective:2000px] mx-auto w-full max-w-2xl"
+                className="group relative h-[550px] [perspective:2000px] w-full"
               >
                 <div className="relative h-full w-full transition-all duration-700 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)]">
                   {/* Front Side */}
@@ -209,15 +209,15 @@ export default function ServicesPage() {
                         {service.icon}
                       </div>
                       <div className="space-y-3">
-                        <h3 className="font-headline text-3xl font-bold text-primary">
+                        <h3 className="font-headline text-2xl font-bold text-primary">
                           {service.title}
                         </h3>
-                        <p className="text-muted-foreground text-lg max-w-md italic">
+                        <p className="text-muted-foreground text-base italic">
                           {service.description}
                         </p>
                       </div>
                       <div className="flex flex-col items-center gap-4 pt-4">
-                        <div className="inline-flex items-center gap-2 text-primary font-bold animate-pulse text-sm">
+                        <div className="inline-flex items-center gap-2 text-primary font-bold animate-pulse text-xs">
                           <span>Hover to see Full Curriculum</span>
                           <ArrowRight className="h-4 w-4" />
                         </div>
@@ -229,25 +229,25 @@ export default function ServicesPage() {
                   </div>
 
                   {/* Back Side */}
-                  <div className="absolute inset-0 h-full w-full rounded-2xl border-2 border-primary bg-primary p-6 md:p-8 text-primary-foreground shadow-2xl [backface-visibility:hidden] [transform:rotateY(180deg)] overflow-hidden">
+                  <div className="absolute inset-0 h-full w-full rounded-2xl border-2 border-primary bg-primary p-6 text-primary-foreground shadow-2xl [backface-visibility:hidden] [transform:rotateY(180deg)] overflow-hidden">
                     <div className="flex h-full flex-col">
                       <div className="flex items-center justify-between mb-4 border-b border-primary-foreground/20 pb-4">
-                        <h4 className="font-headline text-xl font-bold">
+                        <h4 className="font-headline text-lg font-bold">
                           {service.curriculumTitle}
                         </h4>
-                        <span className="text-[10px] font-bold uppercase tracking-widest bg-white/20 px-2.5 py-1 rounded-md">
-                          {service.modules.length} Modules
+                        <span className="text-[10px] font-bold uppercase tracking-widest bg-white/20 px-2 py-0.5 rounded-md">
+                          {service.modules.length}
                         </span>
                       </div>
                       
                       <div className="flex-1 overflow-y-auto pr-2 custom-scrollbar">
-                        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-2">
+                        <div className="flex flex-col gap-2">
                           {service.modules.map((module, idx) => (
                             <div key={idx} className="flex items-start gap-2 group/item">
                               <div className="mt-1 flex-shrink-0">
                                 <CheckCircle2 className="h-3 w-3 text-primary-foreground/80" />
                               </div>
-                              <span className="text-[12px] font-medium leading-tight">
+                              <span className="text-[11px] font-medium leading-tight">
                                 {idx + 1}. {module}
                               </span>
                             </div>
@@ -257,7 +257,7 @@ export default function ServicesPage() {
 
                       <div className="mt-4 pt-4 border-t border-primary-foreground/20 text-center">
                         <p className="text-[10px] font-bold uppercase tracking-[0.3em] opacity-80">
-                          100% Online Certification Prep
+                          Online Certification Prep
                         </p>
                       </div>
                     </div>
