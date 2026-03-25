@@ -34,7 +34,7 @@ const NavLink = ({
     href={href}
     onClick={onClick}
     className={cn(
-      "relative text-sm font-semibold transition-all duration-200 py-2 group",
+      "relative text-sm font-semibold transition-all duration-300 py-2 group flex items-center justify-center",
       isActive 
         ? "text-primary" 
         : "text-foreground/70 hover:text-primary",
@@ -43,7 +43,7 @@ const NavLink = ({
   >
     {label}
     <span className={cn(
-      "absolute bottom-0 left-0 h-[2px] bg-primary transition-all duration-300",
+      "absolute bottom-0 left-1/2 -translate-x-1/2 h-[2px] bg-primary transition-all duration-300 ease-out",
       isActive ? "w-full" : "w-0 group-hover:w-full"
     )} />
   </Link>
@@ -81,19 +81,19 @@ export default function Header() {
 
           <div className="flex items-center gap-4">
             <Button 
-              className="hidden md:flex group gap-2 rounded-full font-bold px-6 shadow-md hover:shadow-lg transition-all"
+              className="hidden md:flex group gap-2 rounded-full font-bold px-8 shadow-md hover:shadow-xl hover:-translate-y-1 active:scale-95 transition-all duration-300 bg-primary text-primary-foreground border-none"
               asChild
             >
               <Link href="/contact">
                 Enroll Now
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1.5" />
               </Link>
             </Button>
 
             <div className="md:hidden">
               <Sheet open={isMobileMenuOpen} onOpenChange={setMobileMenuOpen}>
                 <SheetTrigger asChild>
-                  <Button variant="ghost" size="icon" className="hover:bg-primary/10 hover:text-primary">
+                  <Button variant="ghost" size="icon" className="hover:bg-primary/10 hover:text-primary transition-colors duration-200">
                     <Menu className="h-6 w-6" />
                     <span className="sr-only">Toggle navigation menu</span>
                   </Button>
@@ -115,12 +115,12 @@ export default function Header() {
                           {...link}
                           isActive={pathname === link.href}
                           onClick={closeMenu}
-                          className="text-xl py-4 border-b border-muted last:border-0"
+                          className="text-xl py-4 border-b border-muted last:border-0 justify-start"
                         />
                       ))}
                     </nav>
                     <Button 
-                      className="w-full rounded-xl py-6 font-bold text-lg" 
+                      className="w-full rounded-xl py-7 font-bold text-lg shadow-lg hover:shadow-xl active:scale-[0.98] transition-all duration-300" 
                       onClick={closeMenu}
                       asChild
                     >
