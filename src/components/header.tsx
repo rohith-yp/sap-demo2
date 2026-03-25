@@ -34,7 +34,7 @@ const NavLink = ({
     href={href}
     onClick={onClick}
     className={cn(
-      "relative text-sm font-semibold transition-all duration-300 py-2 group flex items-center justify-center",
+      "relative text-sm font-semibold transition-all duration-300 py-2 group flex items-center justify-center hover:scale-105 active:scale-95",
       isActive 
         ? "text-primary" 
         : "text-foreground/70 hover:text-primary",
@@ -43,7 +43,7 @@ const NavLink = ({
   >
     {label}
     <span className={cn(
-      "absolute bottom-0 left-1/2 -translate-x-1/2 h-[2px] bg-primary transition-all duration-300 ease-out",
+      "absolute bottom-0 left-1/2 -translate-x-1/2 h-[2px] bg-primary transition-all duration-500 ease-out",
       isActive ? "w-full" : "w-0 group-hover:w-full"
     )} />
   </Link>
@@ -69,6 +69,7 @@ export default function Header() {
             <Logo />
           </Link>
 
+          {/* Nav visible on tablets/laptops and up */}
           <nav className="hidden items-center gap-8 md:flex">
             {navLinks.map((link) => (
               <NavLink
@@ -90,6 +91,7 @@ export default function Header() {
               </Link>
             </Button>
 
+            {/* Mobile menu trigger */}
             <div className="md:hidden">
               <Sheet open={isMobileMenuOpen} onOpenChange={setMobileMenuOpen}>
                 <SheetTrigger asChild>
