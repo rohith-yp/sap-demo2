@@ -2,14 +2,14 @@
   "placeholderImages": [
     {
       "id": "hero",
-      "description": "A professional, high-quality corporate technology background featuring abstract digital data flows and cloud network visuals in a modern enterprise style.",
-      "imageUrl": "https://picsum.photos/seed/saptechhubhero/1920/1080",
-      "imageHint": "corporate technology"
+      "description": "Professional enterprise software background with abstract ERP dashboards, data analytics visualizations, and glowing network lines on a deep navy blue tech gradient.",
+      "imageUrl": "https://picsum.photos/seed/enterprise-erp-systems/1920/1080",
+      "imageHint": "enterprise technology"
     },
     {
       "id": "about",
       "description": "A modern dashboard displaying complex business analytics, representing SAP's data processing capabilities.",
-      "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaH3fHxkYXNoYm9hcmR8ZW58MHx8fHwxNzIyMjc4MjI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaH3fHxkYXNoYm9hcmR8ZW58MHx8fHwxNzIzMjc4MjI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "data dashboard"
     },
     {
