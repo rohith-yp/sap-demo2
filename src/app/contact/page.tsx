@@ -18,6 +18,12 @@ const WhatsAppIcon = ({ className }: { className?: string }) => (
 );
 
 export default function ContactPage() {
+  const officeAddress = "No 52, 14th main, SBM colony, srinivas nagar, BSK 1st stage, bangalore-560050";
+  const googleMapsUrl = `https://www.google.com/maps/embed/v1/place?key=REPLACE_WITH_YOUR_GOOGLE_MAPS_API_KEY&q=${encodeURIComponent(officeAddress)}`;
+  
+  // Using a standard embed URL format that doesn't strictly require an API key for basic display if preferred
+  const standardMapEmbed = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.5476046297314!2d77.5502157!3d12.9367468!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3e185078a993%3A0xc3f3456c60528e1c!2sSBM%20Colony%2C%20Srinivasa%20Nagar%2C%20Banashankari%201st%20Stage%2C%20Banashankari%2C%20Bengaluru%2C%20Karnataka%20560050!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin";
+
   return (
     <>
         <section className="w-full py-16 md:py-24 lg:py-32 bg-secondary">
@@ -38,7 +44,7 @@ export default function ContactPage() {
             <div className="grid gap-12 md:grid-cols-2">
               <div className="space-y-8">
                 <div className="space-y-4">
-                  <h3 className="text-2xl font-bold font-headline text-primary">Virtual Office & Contact</h3>
+                  <h3 className="text-2xl font-bold font-headline text-primary">Administrative Office</h3>
                   <p className="text-muted-foreground italic">
                     Note: Our physical presence is for administrative purposes only. All classes and student support are 100% online.
                   </p>
@@ -46,8 +52,8 @@ export default function ContactPage() {
                     <div className="flex items-start gap-4">
                       <MapPin className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
                       <div>
-                        <h4 className="font-semibold text-lg">Administrative HQ</h4>
-                        <p className="text-muted-foreground">890 Broadway, New York, NY 10003, USA</p>
+                        <h4 className="font-semibold text-lg">HQ Address</h4>
+                        <p className="text-muted-foreground">{officeAddress}</p>
                       </div>
                     </div>
                      <Separator />
@@ -90,8 +96,8 @@ export default function ContactPage() {
               </div>
               <div className="relative rounded-xl overflow-hidden h-[400px] md:h-full shadow-xl">
                  <iframe
-                    title="Google Map of SAP Tech Hub"
-                    src="https://maps.google.com/maps?q=890%20Broadway,%20New%20York,%20NY%2010003&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                    title="Google Map of SAP Tech Hub Bangalore Office"
+                    src={standardMapEmbed}
                     className="absolute inset-0 w-full h-full border-0"
                     allowFullScreen
                     loading="lazy"
