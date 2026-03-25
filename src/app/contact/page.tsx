@@ -19,10 +19,8 @@ const WhatsAppIcon = ({ className }: { className?: string }) => (
 
 export default function ContactPage() {
   const officeAddress = "No 52, 14th main, SBM colony, srinivas nagar, BSK 1st stage, bangalore-560050";
-  const googleMapsUrl = `https://www.google.com/maps/embed/v1/place?key=REPLACE_WITH_YOUR_GOOGLE_MAPS_API_KEY&q=${encodeURIComponent(officeAddress)}`;
-  
-  // Using a standard embed URL format that doesn't strictly require an API key for basic display if preferred
-  const standardMapEmbed = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.5476046297314!2d77.5502157!3d12.9367468!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3e185078a993%3A0xc3f3456c60528e1c!2sSBM%20Colony%2C%20Srinivasa%20Nagar%2C%20Banashankari%201st%20Stage%2C%20Banashankari%2C%20Bengaluru%2C%20Karnataka%20560050!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin";
+  // Updated to use a search-based pin without requiring a personal API key in the generic URL
+  const pinnedMapEmbed = `https://maps.google.com/maps?q=${encodeURIComponent(officeAddress)}&t=&z=16&ie=UTF8&iwloc=&output=embed`;
 
   return (
     <>
@@ -54,6 +52,14 @@ export default function ContactPage() {
                       <div>
                         <h4 className="font-semibold text-lg">HQ Address</h4>
                         <p className="text-muted-foreground">{officeAddress}</p>
+                        <a 
+                          href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(officeAddress)}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-xs text-primary font-bold hover:underline mt-2 inline-block"
+                        >
+                          Get Directions
+                        </a>
                       </div>
                     </div>
                      <Separator />
@@ -94,10 +100,10 @@ export default function ContactPage() {
                   </div>
                 </div>
               </div>
-              <div className="relative rounded-xl overflow-hidden h-[400px] md:h-full shadow-xl">
+              <div className="relative rounded-xl overflow-hidden h-[400px] md:h-full shadow-xl border-4 border-white ring-1 ring-primary/10">
                  <iframe
                     title="Google Map of SAP Tech Hub Bangalore Office"
-                    src={standardMapEmbed}
+                    src={pinnedMapEmbed}
                     className="absolute inset-0 w-full h-full border-0"
                     allowFullScreen
                     loading="lazy"
