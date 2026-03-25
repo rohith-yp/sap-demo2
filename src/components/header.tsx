@@ -34,7 +34,7 @@ const NavLink = ({
     href={href}
     onClick={onClick}
     className={cn(
-      "relative text-sm font-semibold transition-all duration-200 py-2",
+      "relative text-sm font-semibold transition-all duration-200 py-2 group",
       isActive 
         ? "text-primary" 
         : "text-foreground/70 hover:text-primary",
@@ -69,7 +69,7 @@ export default function Header() {
             <Logo />
           </Link>
 
-          <nav className="hidden items-center gap-8 lg:flex">
+          <nav className="hidden items-center gap-8 md:flex">
             {navLinks.map((link) => (
               <NavLink
                 key={link.href}
@@ -90,7 +90,7 @@ export default function Header() {
               </Link>
             </Button>
 
-            <div className="lg:hidden">
+            <div className="md:hidden">
               <Sheet open={isMobileMenuOpen} onOpenChange={setMobileMenuOpen}>
                 <SheetTrigger asChild>
                   <Button variant="ghost" size="icon" className="hover:bg-primary/10 hover:text-primary">

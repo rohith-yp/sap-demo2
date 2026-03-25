@@ -26,10 +26,10 @@ export function Logo({ className, isFooter = false }: LogoProps) {
           TECH HUB
         </span>
       </div>
-      <div className="flex items-center gap-2 mt-1">
+      <div className="flex flex-col gap-1 mt-1">
         <div className={cn(
-          "h-[2px] w-8 rounded-full transition-all duration-300 group-hover:w-12",
-          isFooter ? "bg-primary-foreground/50" : "bg-primary"
+          "h-[3px] w-12 rounded-full transition-all duration-300 group-hover:w-full",
+          isFooter ? "bg-primary-foreground" : "bg-primary"
         )} />
         <span
           className={cn(
