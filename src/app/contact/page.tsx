@@ -68,7 +68,7 @@ export default function ContactPage() {
                     <div className="flex items-start gap-4">
                       <PhoneIcon className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
                       <div>
-                        <h4 className="font-semibold text-lg">Phone / WhatsApp</h4>
+                        <h4 className="font-semibold text-lg">Phone</h4>
                         <a href="tel:+917019893365" className="text-muted-foreground hover:underline">
                             +91 7019893365
                         </a>
