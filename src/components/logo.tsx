@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { cn } from "@/lib/utils";
 
 type LogoProps = {
@@ -8,33 +7,37 @@ type LogoProps = {
 
 export function Logo({ className, isFooter = false }: LogoProps) {
   return (
-    <div className={cn("flex items-center gap-3", className)}>
-      <div className="flex-shrink-0 relative h-10 w-10">
-        <Image
-          src="/logo.png"
-          alt="SAP Tech Hub Logo"
-          fill
-          className="object-contain"
-          priority
-        />
-      </div>
-      <div className="flex flex-col leading-none">
+    <div className={cn("flex flex-col leading-none group cursor-pointer", className)}>
+      <div className="flex items-baseline gap-1">
         <span
           className={cn(
-            "font-headline font-bold text-xl tracking-tight",
-            isFooter ? "text-primary-foreground" : "text-foreground"
+            "font-headline font-extrabold text-2xl tracking-tighter transition-colors",
+            isFooter ? "text-primary-foreground" : "text-foreground group-hover:text-primary"
           )}
         >
-          SAP TECH HUB
+          SAP
         </span>
         <span
           className={cn(
-            "font-body text-[10px] font-bold tracking-[0.25em] uppercase mt-1",
-            isFooter ? "text-primary-foreground/80" : "text-muted-foreground",
-            "hidden sm:block"
+            "font-headline font-light text-2xl tracking-tighter",
+            isFooter ? "text-primary-foreground/90" : "text-primary"
           )}
         >
-          SAP TRAINING CENTER
+          TECH HUB
+        </span>
+      </div>
+      <div className="flex items-center gap-2 mt-1">
+        <div className={cn(
+          "h-[2px] w-8 rounded-full transition-all duration-300 group-hover:w-12",
+          isFooter ? "bg-primary-foreground/50" : "bg-primary"
+        )} />
+        <span
+          className={cn(
+            "font-body text-[9px] font-bold tracking-[0.3em] uppercase",
+            isFooter ? "text-primary-foreground/70" : "text-muted-foreground"
+          )}
+        >
+          Training Center
         </span>
       </div>
     </div>
