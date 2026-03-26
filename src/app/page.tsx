@@ -125,6 +125,14 @@ export default function Home() {
           )}
           <div className="absolute inset-0 bg-black/60" />
         </div>
+
+        {/* Large Animated Background Text */}
+        <div className="absolute inset-0 flex items-center justify-center pointer-events-none select-none overflow-hidden">
+          <span className="text-[22rem] md:text-[45rem] font-black text-white/[0.04] animate-float leading-none tracking-tighter uppercase font-headline">
+            SAP
+          </span>
+        </div>
+
         <div className="relative z-10 container mx-auto px-4 md:px-6">
           <div className="flex flex-col items-center space-y-6">
             <div className="inline-flex items-center gap-2 bg-primary/20 backdrop-blur-md px-4 py-2 rounded-full border border-primary/30 text-primary-foreground text-sm font-bold uppercase tracking-widest">
@@ -137,8 +145,8 @@ export default function Home() {
             <p className="max-w-3xl text-lg text-white/90 md:text-xl">
               Master the world&apos;s leading enterprise software with SAP Tech Hub. Our expert-led <strong>Online courses</strong> pave your way to a successful career from the comfort of your home.
             </p>
-            <div className="flex flex-col gap-4 min-[400px]:flex-row">
-              <Button size="lg" className="text-lg px-8 shadow-xl hover:scale-105 transition-transform" asChild>
+            <div className="flex flex-col gap-4 min-[400px]:flex-row pt-4">
+              <Button size="lg" className="text-lg px-10 py-7 rounded-full shadow-2xl hover:scale-105 hover:-translate-y-1 active:scale-95 transition-all duration-300" asChild>
                 <Link href="/contact">Book an Appointment</Link>
               </Button>
             </div>

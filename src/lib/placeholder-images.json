@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero",
-      "description": "A realistic enterprise resource planning (ERP) software interface featuring structured data tables, transaction panels, and management forms in a clean light grey and blue corporate UI layout.",
-      "imageUrl": "https://picsum.photos/seed/sap-erp-system-gui/1920/1080",
-      "imageHint": "ERP dashboard"
+      "description": "A professional enterprise resource planning (ERP) dashboard featuring structured data tables and a modern tech interface in deep blue and corporate grey tones.",
+      "imageUrl": "https://picsum.photos/seed/sap-enterprise-gui/1920/1080",
+      "imageHint": "enterprise software dashboard"
     },
     {
       "id": "about",
