@@ -118,7 +118,7 @@ export default function Home() {
               src={heroImage.imageUrl}
               alt={heroImage.description}
               fill
-              className="object-cover animate-bg-zoom opacity-40"
+              className="object-cover animate-bg-zoom opacity-20"
               data-ai-hint={heroImage.imageHint}
               priority
             />
@@ -128,7 +128,7 @@ export default function Home() {
 
         {/* Large Bold Animated Background Text */}
         <div className="absolute inset-0 flex items-center justify-center pointer-events-none select-none overflow-hidden">
-          <span className="text-[25rem] md:text-[50rem] font-black text-white/[0.07] animate-float leading-none tracking-tighter uppercase font-headline">
+          <span className="text-[25rem] md:text-[50rem] font-black text-white/[0.1] animate-float leading-none tracking-tighter uppercase font-headline">
             SAP
           </span>
         </div>
