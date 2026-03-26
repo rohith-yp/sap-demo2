@@ -126,9 +126,9 @@ export default function Home() {
           <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/60 to-background" />
         </div>
 
-        {/* Large Bold Animated Background Text */}
+        {/* Large Bold Animated Background Text - Corrected Size & Visibility */}
         <div className="absolute inset-0 flex items-center justify-center pointer-events-none select-none overflow-hidden">
-          <span className="text-[25rem] md:text-[50rem] font-black text-white/[0.1] animate-float leading-none tracking-tighter uppercase font-headline">
+          <span className="text-[12rem] md:text-[25rem] font-black text-white/[0.12] animate-float leading-none tracking-tighter uppercase font-headline">
             SAP
           </span>
         </div>
