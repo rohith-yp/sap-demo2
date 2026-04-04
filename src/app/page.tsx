@@ -126,9 +126,9 @@ export default function Home() {
           <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/60 to-background" />
         </div>
 
-        {/* Large Bold Animated Background Text - Corrected Size & Visibility */}
+        {/* Large Bold Animated Background Text - Corrected Size & Enhanced Visibility */}
         <div className="absolute inset-0 flex items-center justify-center pointer-events-none select-none overflow-hidden">
-          <span className="text-[12rem] md:text-[25rem] font-black text-white/[0.12] animate-float leading-none tracking-tighter uppercase font-headline">
+          <span className="text-[12rem] md:text-[25rem] font-black text-primary/25 animate-float leading-none tracking-tighter uppercase font-headline">
             SAP
           </span>
         </div>
@@ -139,10 +139,10 @@ export default function Home() {
               <Video className="h-4 w-4" />
               100% Online Batches Only
             </div>
-            <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
+            <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl drop-shadow-sm">
               Empowerment Through SAP Education
             </h1>
-            <p className="max-w-3xl text-lg text-white/90 md:text-xl">
+            <p className="max-w-3xl text-lg text-white/90 md:text-xl drop-shadow-sm">
               Master the world&apos;s leading enterprise software with SAP Tech Hub. Our expert-led <strong>Online courses</strong> pave your way to a successful career from the comfort of your home.
             </p>
             <div className="flex flex-col gap-4 min-[400px]:flex-row pt-4">
