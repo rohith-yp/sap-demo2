@@ -1,10 +1,11 @@
 import Image from "next/image";
-import Link from "next/link";
 import { GraduationCap, Users, Briefcase, Video } from "lucide-react";
 
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+
+const GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeoEqk6CgtoNzifMrjPxZUb-zDsbK4JYgbVEbgKlqQt5bI7YA/viewform?usp=publish-editor";
 
 const whoCanJoin = [
   {
@@ -66,7 +67,7 @@ export default function Home() {
             </p>
             <div className="flex flex-col gap-4 min-[400px]:flex-row pt-4">
               <Button size="lg" className="text-lg px-10 py-7 rounded-full shadow-2xl hover:scale-105 hover:-translate-y-1 active:scale-95 transition-all duration-300" asChild>
-                <Link href="/contact">Book an Appointment</Link>
+                <a href={GOOGLE_FORM_URL} target="_blank" rel="noopener noreferrer">Book an Appointment</a>
               </Button>
             </div>
           </div>

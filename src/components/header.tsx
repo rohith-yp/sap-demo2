@@ -10,6 +10,8 @@ import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger, SheetHeader, SheetTitle, SheetDescription } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
 
+const GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeoEqk6CgtoNzifMrjPxZUb-zDsbK4JYgbVEbgKlqQt5bI7YA/viewform?usp=publish-editor";
+
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About Us" },
@@ -85,10 +87,10 @@ export default function Header() {
               className="hidden md:flex group gap-2 rounded-full font-bold px-8 shadow-md hover:shadow-xl hover:-translate-y-1 active:scale-95 transition-all duration-300 bg-primary text-primary-foreground border-none"
               asChild
             >
-              <Link href="/contact">
+              <a href={GOOGLE_FORM_URL} target="_blank" rel="noopener noreferrer">
                 Enroll Now
                 <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1.5" />
-              </Link>
+              </a>
             </Button>
 
             {/* Mobile menu trigger */}
@@ -126,7 +128,7 @@ export default function Header() {
                       onClick={closeMenu}
                       asChild
                     >
-                      <Link href="/contact">Get Started Today</Link>
+                      <a href={GOOGLE_FORM_URL} target="_blank" rel="noopener noreferrer">Get Started Today</a>
                     </Button>
                   </div>
                 </SheetContent>
