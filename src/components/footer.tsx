@@ -21,7 +21,7 @@ const socialLinks = [
   },
   { 
     name: 'Instagram', 
-    href: 'https://www.instagram.com/saptechhub252026?utm_source=qr&igsh=MWN3eG5oODl4YnV3ZQ==', 
+    href: 'https://www.instagram.com/saptechhub252026/', 
     icon: <Instagram className="h-6 w-6" /> 
   },
   { 
