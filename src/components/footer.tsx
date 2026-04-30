@@ -1,4 +1,3 @@
-
 import Link from 'next/link';
 import { Logo } from './logo';
 import { Instagram, Youtube, Video } from 'lucide-react';
@@ -27,7 +26,7 @@ const socialLinks = [
   },
   { 
     name: 'YouTube', 
-    href: 'https://www.youtube.com/@saptechhub',
+    href: 'https://www.youtube.com/@SAPTECHHUB-q2k',
     icon: <Youtube className="h-6 w-6" /> 
   },
 ];
